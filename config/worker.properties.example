@@ -1,0 +1,14 @@
+# Leave blank to use the local hostname.
+worker.id=worker-1
+worker.auth.token=REPLACE_WITH_SHARED_SECRET_OF_AT_LEAST_32_CHARACTERS
+
+# Use 127.0.0.1 on one laptop, or the coordinator laptop's hotspot IPv4 on a LAN.
+coordinator.host=127.0.0.1
+coordinator.port=9090
+
+worker.threads=2
+worker.temp.dir=./tmp/worker
+
+tools.ytdlp.path=yt-dlp
+tools.ffmpeg.path=ffmpeg
+worker.download.timeout.seconds=120

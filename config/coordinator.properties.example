@@ -1,0 +1,11 @@
+# Telegram Bot Token (copy to config/coordinator.properties; never commit the real value)
+telegram.bot.token=REPLACE_WITH_BOTFATHER_TOKEN
+worker.auth.token=REPLACE_WITH_SHARED_SECRET_OF_AT_LEAST_32_CHARACTERS
+
+# Bind to all interfaces for workers on a hotspot LAN; localhost remains reachable locally.
+coordinator.bind.host=0.0.0.0
+coordinator.port=9090
+
+# Temporary storage and conservative Telegram upload size limit.
+coordinator.temp.dir=./tmp/coordinator
+telegram.max.file.size.mb=48
